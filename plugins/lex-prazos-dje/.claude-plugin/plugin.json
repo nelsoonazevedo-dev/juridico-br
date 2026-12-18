@@ -1,0 +1,10 @@
+{
+  "name": "lex-prazos-dje",
+  "version": "0.5.0",
+  "description": "Calculo de prazos do CPC em dias uteis com calendario forense e intimacoes do Domicilio Judicial Eletronico (a confirmacao de leitura fica em modo de teste por padrao).",
+  "author": {
+    "name": "ehrodan (empacotado como plugin)"
+  },
+  "repository": "https://github.com/ehrodan/lexmcp",
+  "license": "MIT"
+}

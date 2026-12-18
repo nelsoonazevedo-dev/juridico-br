@@ -1,0 +1,10 @@
+{
+  "name": "lex-processos",
+  "version": "0.5.0",
+  "description": "Consulta e monitoramento de processos em 91 tribunais pelo DataJud do CNJ: dados, movimentacoes, resumo de andamento e monitoramento em lote.",
+  "author": {
+    "name": "ehrodan (empacotado como plugin)"
+  },
+  "repository": "https://github.com/ehrodan/lexmcp",
+  "license": "MIT"
+}

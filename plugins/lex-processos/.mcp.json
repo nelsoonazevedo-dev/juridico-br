@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "lex-processos": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/ehrodan/lexmcp",
+        "python",
+        "${CLAUDE_PLUGIN_ROOT}/run.py",
+        "buscar_processo_por_numero,listar_movimentacoes,resumir_andamento,monitorar_processo,listar_processos_monitorados,executar_monitoramento_em_lote,listar_tribunais"
+      ],
+      "env": {
+        "JURIDICO_CORPUS_DB": "${HOME}/.lexmcp/corpus_juridico.sqlite3",
+        "JURIDICO_VISUAL_LAW_DIR": "${HOME}/.lexmcp/visual-law",
+        "JURIDICO_DOCUMENTOS_DIR": "${HOME}/.lexmcp/documentos"
+      }
+    }
+  }
+}

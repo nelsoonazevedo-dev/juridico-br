@@ -1,0 +1,10 @@
+{
+  "name": "lex-legislacao",
+  "version": "0.5.0",
+  "description": "Pesquisa de legislacao no LexML e corpus juridico local com texto oficial por artigo, incluindo as Normas Regulamentadoras do MTE.",
+  "author": {
+    "name": "ehrodan (empacotado como plugin)"
+  },
+  "repository": "https://github.com/ehrodan/lexmcp",
+  "license": "MIT"
+}

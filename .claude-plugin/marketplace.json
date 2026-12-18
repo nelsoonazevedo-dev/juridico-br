@@ -1,0 +1,47 @@
+{
+  "name": "juridico-br",
+  "owner": {
+    "name": "nelsoonazevedo-dev"
+  },
+  "metadata": {
+    "description": "Plugins juridicos brasileiros: lexmcp (ehrodan) separado por area e brlaw_mcp_server (pdmtt)"
+  },
+  "plugins": [
+    {
+      "name": "brlaw-precedentes",
+      "source": "./plugins/brlaw-precedentes",
+      "description": "Pesquisa de jurisprudencia do STF, STJ e TST direto nos sites oficiais (brlaw_mcp_server). Baixa o Chromium na primeira execucao.",
+      "version": "0.4.2"
+    },
+    {
+      "name": "lex-escrita",
+      "source": "./plugins/lex-escrita",
+      "description": "Escrita juridica ancorada em fontes: minutas, argumentos, auditoria de citacoes, documentos Visual Law e Word, e analise por quatro perspectivas.",
+      "version": "0.5.0"
+    },
+    {
+      "name": "lex-legislacao",
+      "source": "./plugins/lex-legislacao",
+      "description": "Pesquisa de legislacao no LexML e corpus juridico local com texto oficial por artigo, incluindo as Normas Regulamentadoras do MTE.",
+      "version": "0.5.0"
+    },
+    {
+      "name": "lex-prazos-dje",
+      "source": "./plugins/lex-prazos-dje",
+      "description": "Calculo de prazos do CPC em dias uteis com calendario forense e intimacoes do Domicilio Judicial Eletronico (a confirmacao de leitura fica em modo de teste por padrao).",
+      "version": "0.5.0"
+    },
+    {
+      "name": "lex-processos",
+      "source": "./plugins/lex-processos",
+      "description": "Consulta e monitoramento de processos em 91 tribunais pelo DataJud do CNJ: dados, movimentacoes, resumo de andamento e monitoramento em lote.",
+      "version": "0.5.0"
+    },
+    {
+      "name": "lex-raciocinio-escrita",
+      "source": "./plugins/lex-raciocinio-escrita",
+      "description": "Skill de raciocinio e escrita juridica (analise por regras, hierarquia de autoridade, estrutura de prova CREAC, escrita persuasiva e paragrafacao), do lexmcp.",
+      "version": "0.5.0"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "lex-legislacao": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/ehrodan/lexmcp",
+        "python",
+        "${CLAUDE_PLUGIN_ROOT}/run.py",
+        "pesquisar_lexml,resolver_urn_lexml,listar_fontes_corpus_juridico,sincronizar_corpus_juridico,consultar_corpus_juridico,estatisticas_corpus_juridico,listar_normas_regulamentadoras,sincronizar_normas_regulamentadoras"
+      ],
+      "env": {
+        "JURIDICO_CORPUS_DB": "${HOME}/.lexmcp/corpus_juridico.sqlite3",
+        "JURIDICO_VISUAL_LAW_DIR": "${HOME}/.lexmcp/visual-law",
+        "JURIDICO_DOCUMENTOS_DIR": "${HOME}/.lexmcp/documentos"
+      }
+    }
+  }
+}

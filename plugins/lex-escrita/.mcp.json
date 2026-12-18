@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "lex-escrita": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/ehrodan/lexmcp",
+        "python",
+        "${CLAUDE_PLUGIN_ROOT}/run.py",
+        "preparar_minuta_juridica,listar_tipos_minuta_juridica,construir_argumento_juridico,redigir_argumento_juridico,auditar_citacoes_juridicas,gerar_documento_visual_law,gerar_documento_word_juridico,diagnosticar_neurodiversidade_juridica,consultar_corpus_juridico"
+      ],
+      "env": {
+        "JURIDICO_CORPUS_DB": "${HOME}/.lexmcp/corpus_juridico.sqlite3",
+        "JURIDICO_VISUAL_LAW_DIR": "${HOME}/.lexmcp/visual-law",
+        "JURIDICO_DOCUMENTOS_DIR": "${HOME}/.lexmcp/documentos"
+      }
+    }
+  }
+}

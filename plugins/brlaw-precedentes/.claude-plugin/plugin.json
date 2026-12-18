@@ -1,0 +1,1 @@
+{"name":"brlaw-precedentes","version":"0.4.2","description":"Pesquisa de jurisprudencia do STF, STJ e TST direto nos sites oficiais (brlaw_mcp_server). Baixa o Chromium na primeira execucao.","author":{"name":"Pedro Roque de Mattia (empacotado como plugin)"},"repository":"https://github.com/pdmtt/brlaw_mcp_server","license":"MIT"}

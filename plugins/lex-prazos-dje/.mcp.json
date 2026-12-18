@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "lex-prazos-dje": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/ehrodan/lexmcp",
+        "python",
+        "${CLAUDE_PLUGIN_ROOT}/run.py",
+        "calcular_proximo_prazo,listar_intimacoes,confirmar_leitura_intimacao,listar_tribunais"
+      ],
+      "env": {
+        "JURIDICO_CORPUS_DB": "${HOME}/.lexmcp/corpus_juridico.sqlite3",
+        "JURIDICO_VISUAL_LAW_DIR": "${HOME}/.lexmcp/visual-law",
+        "JURIDICO_DOCUMENTOS_DIR": "${HOME}/.lexmcp/documentos"
+      }
+    }
+  }
+}

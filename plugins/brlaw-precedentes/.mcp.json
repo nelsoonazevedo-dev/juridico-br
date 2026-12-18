@@ -1,0 +1,1 @@
+{"mcpServers":{"brlaw":{"command":"uvx","args":["--with","mcp[cli]>=1.6.0,<2","--from","git+https://github.com/pdmtt/brlaw_mcp_server","python","${CLAUDE_PLUGIN_ROOT}/run.py"]}}}
